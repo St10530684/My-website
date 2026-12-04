@@ -2,17 +2,34 @@ Harley Mabuza
 ST10530684
 
 
- Project Overview (complete)This project involves the design and development of a responsive website for Leeboo Bakes . The organisation currently has limited online presence. The purpose of the website is to increase visibility, provide accurate information about services, and allow users to contact/donate/volunteer online. 
- The website will be built using HTML5, CSS and JavaScript for Part 1, with Part 2 and Part 3 adding interactivity and backend functionality.4. Website Goals and ObjectivesGoals:To create a professional online presence for the organisation.To increase public awareness and community engagement.To make information easily accessible on all devices.Objectives:Design a fully responsive website that works on mobile, tablet and desktop.Provide clear navigation with Home, About, Services, Gallery, Contact pages.
- Increase user inquiries via a functional contact form by 50%.
- Improve SEO visibility with proper meta tags and semantic HTML.Ensure accessibility and fast loading time.
+  Lee's Bakes & Cakes - Website
 
-Key Features and Functionality
-responsive Navigation Bar: Hamburger menu for mobile devices.Hero Section:
-With call-to-action buttons (Donate / Volunteer / Contact Us).About Us Section: Mission, vision and team information.
+ Project Overview
+This website was built for Lee's Bakes & Cakes, a home bakery in Pretoria, South Africa. 
+Customers can view cakes, search the gallery, view cake details in a lightbox, and send an enquiry through the contact form.
 
-Services/Programmes Page: Details of what the organisation offers.Image Gallery: 
-Showcasing past events and community work.Contact Form: With form validation (name, email, message).
+This project was created for WEBP - Web Development POE.
+
+Live Website
+Live Link: https://st10530684.github.io/My-website/
+
+Features
+- **Home Page:** Hero image, featured cakes, and business info
+- **Gallery Page:** Cake gallery with live search and lightbox
+- **Search / Dynamic Content:** Type in the search box to filter cakes instantly using JavaScript
+- **Lightbox:** Click any gallery image to view it bigger, click X or outside to close
+- **Services Page:** List of cakes and prices
+- **Contact Page:** Contact form with JavaScript validation and success message
+- **Responsive Design:** Works on phone, tablet and desktop
+- **SEO:** Unique title and meta description on every page, alt text on all images
+
+Technologies Used
+- HTML
+- CSS
+- JavaScript (Vanilla JS)
+- GitHub Pages for deployment
+
+Project Structure
 
  
 <img width="540" height="837" alt="Screenshot 2026-09-18 222454" src="https://github.com/user-attachments/assets/4c2bf1b2-bb6c-4aef-92c2-229fbb52613e" />
