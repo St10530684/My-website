@@ -4,8 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Leeboo Bakes | Gallery</title>
+    <meta name="description" content="We sell... in Pretoria. Shop products, view gallery and contact us.">
     <link rel="stylesheet" href="css/my.css">
 </head>
+<input type="text" id="searchBox" placeholder="Search cakes...">
 <body>
     <header>
         <h1>
@@ -18,7 +20,6 @@
                 <dt><a href="index.html">Home</a></dt>
                 <dt><a href="about.html">About</a></dt>
                 <dt><a href="services.html">Services</a></dt>
-                <dt><a href="menu.html">Menu</a></dt>
                 <dt><a href="gallery.html">Gallery</a></dt>
                 <dt><a href="contact.html">Contact</a></dt>
             </ul>
@@ -43,6 +44,12 @@
         <p>&copy; 2026 Leeboo Bakes. Polokwane</p>
         <span id="year"></span>
     </footer>
-    <script src="js/my.js"></script>
+   
+
+    <div id="lightbox" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.8); justify-content:center; align-items:center;">
+  <img id="lightboxImg" src="" alt="" style="max-width:90%; max-height:90%;">
+  <button id="lightboxClose" style="position:absolute; top:20px; right:20px; font-size:30px;">X</button>
+</div>
+ <script src="js/my.js"></script>
 </body>
 </html>
