@@ -29,6 +29,25 @@ Technologies Used
 - JavaScript (Vanilla JS)
 - GitHub Pages for deployment
 
+## References
+
+Mozilla Developer Network (MDN). (n.d.). *HTML: HyperText Markup Language*. Retrieved from https://developer.mozilla.org/en-US/docs/Web/HTML
+
+Mozilla Developer Network (MDN). (n.d.). *CSS: Cascading Style Sheets*. Retrieved from https://developer.mozilla.org/en-US/docs/Web/CSS
+
+Mozilla Developer Network (MDN). (n.d.). *JavaScript Guide*. Retrieved from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+
+W3Schools. (n.d.). *HTML Tutorial*. Retrieved from https://www.w3schools.com/html/
+
+W3Schools. (n.d.). *CSS Tutorial*. Retrieved from https://www.w3schools.com/css/
+
+W3Schools. (n.d.). *JavaScript Tutorial*. Retrieved from https://www.w3schools.com/js/
+
+GitHub Docs. (n.d.). *GitHub Pages Documentation*. Retrieved from https://docs.github.com/en/pages
+
+Google Fonts. (n.d.). *Fonts*. Retrieved from https://fonts.google.com/
+
+Unsplash. (n.d.). *Cake Images*. Retrieved from https://unsplash.com/
 Project Structure
 
  
